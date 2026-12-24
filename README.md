@@ -125,6 +125,8 @@ For this university water-monitoring project fork, I changed how the backend han
 
 ## GitHub activity
 
+![Public contributions](https://img.shields.io/badge/Public%20contributions-7C3AED?style=for-the-badge&logo=github&logoColor=white)
+
 ### Public activity overview
 
 <picture>
@@ -133,8 +135,6 @@ For this university water-monitoring project fork, I changed how the backend han
 </picture>
 
 ### Contribution snake
-
-[![View graph updates](https://img.shields.io/badge/View%20graph%20updates-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/youssefjbeniani/youssefjbeniani/actions/workflows/profile-snake.yml)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/youssefjbeniani/youssefjbeniani/profile-activity/github-snake.svg" />
