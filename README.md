@@ -45,13 +45,19 @@ For this university water-monitoring project fork, I changed how the backend han
 
 ## Tech stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-231733?style=flat-square&logo=typescript&logoColor=80C7FF)
-![React](https://img.shields.io/badge/React-231733?style=flat-square&logo=react&logoColor=80E8FF)
-![Next.js](https://img.shields.io/badge/Next.js-231733?style=flat-square&logo=nextdotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-231733?style=flat-square&logo=supabase&logoColor=83F6C0)
-![Python](https://img.shields.io/badge/Python-231733?style=flat-square&logo=python&logoColor=FFE18B)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-231733?style=flat-square&logo=scikitlearn&logoColor=FFC36D)
-![ESP32](https://img.shields.io/badge/ESP32-231733?style=flat-square&logo=espressif&logoColor=FF94B8)
+**Languages** · JavaScript, TypeScript, Python, Java, C++, SQL
+
+**Frontend** · HTML, CSS, React, Next.js, Tailwind CSS, Vite
+
+**Backend and databases** · Node.js, Express, Supabase, PostgreSQL, SQLite, JDBC
+
+**Data and machine learning** · NumPy, pandas, scikit-learn, Matplotlib, Jupyter, Streamlit
+
+**Embedded and IoT** · ESP32, STM32, Arduino, FreeRTOS, MQTT, Wokwi, ThingSpeak
+
+**Development and deployment** · Git, GitHub, GitHub Actions, Vitest, Cloudflare Workers, Netlify, Vercel
+
+**Systems coursework** · UPPAAL, Hadoop MapReduce, HDFS, Maven, Docker, Ubuntu
 
 ## GitHub activity
 
