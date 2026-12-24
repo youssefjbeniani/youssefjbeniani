@@ -45,19 +45,70 @@ For this university water-monitoring project fork, I changed how the backend han
 
 ## Tech stack
 
-**Languages** · JavaScript, TypeScript, Python, Java, C++, SQL
+**Languages**
 
-**Frontend** · HTML, CSS, React, Next.js, Tailwind CSS, Vite
+![JavaScript](https://img.shields.io/badge/JavaScript-231733?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-231733?style=flat-square&logo=typescript&logoColor=72B8FF)
+![Python](https://img.shields.io/badge/Python-231733?style=flat-square&logo=python&logoColor=77B9F0)
+![Java](https://img.shields.io/badge/Java-231733?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-231733?style=flat-square&logo=cplusplus&logoColor=8CCEFA)
+![SQL](https://img.shields.io/badge/SQL-231733?style=flat-square)
 
-**Backend and databases** · Node.js, Express, Supabase, PostgreSQL, SQLite, JDBC
+**Frontend**
 
-**Data and machine learning** · NumPy, pandas, scikit-learn, Matplotlib, Jupyter, Streamlit
+![HTML](https://img.shields.io/badge/HTML-231733?style=flat-square&logo=html5&logoColor=FF795B)
+![CSS](https://img.shields.io/badge/CSS-231733?style=flat-square&logo=css&logoColor=C6A6FF)
+![React](https://img.shields.io/badge/React-231733?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-231733?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-231733?style=flat-square&logo=tailwindcss&logoColor=56DFF0)
+![Vite](https://img.shields.io/badge/Vite-231733?style=flat-square&logo=vite&logoColor=B7A2FF)
 
-**Embedded and IoT** · ESP32, STM32, Arduino, FreeRTOS, MQTT, Wokwi, ThingSpeak
+**Backend and databases**
 
-**Development and deployment** · Git, GitHub, GitHub Actions, Vitest, Cloudflare Workers, Netlify, Vercel
+![Node.js](https://img.shields.io/badge/Node.js-231733?style=flat-square&logo=nodedotjs&logoColor=8BDB88)
+![Express](https://img.shields.io/badge/Express-231733?style=flat-square&logo=express&logoColor=FFFFFF)
+![Supabase](https://img.shields.io/badge/Supabase-231733?style=flat-square&logo=supabase&logoColor=63DBA4)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-231733?style=flat-square&logo=postgresql&logoColor=85BFFF)
+![SQLite](https://img.shields.io/badge/SQLite-231733?style=flat-square&logo=sqlite&logoColor=75CBFC)
+![JDBC](https://img.shields.io/badge/JDBC-231733?style=flat-square)
 
-**Systems coursework** · UPPAAL, Hadoop MapReduce, HDFS, Maven, Docker, Ubuntu
+**Data and machine learning**
+
+![NumPy](https://img.shields.io/badge/NumPy-231733?style=flat-square&logo=numpy&logoColor=8DBBFF)
+![pandas](https://img.shields.io/badge/pandas-231733?style=flat-square&logo=pandas&logoColor=C4A7FF)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-231733?style=flat-square&logo=scikitlearn&logoColor=FFAB66)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-231733?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-231733?style=flat-square&logo=jupyter&logoColor=FF9E69)
+![Streamlit](https://img.shields.io/badge/Streamlit-231733?style=flat-square&logo=streamlit&logoColor=FF7777)
+
+**Embedded and IoT**
+
+![ESP32](https://img.shields.io/badge/ESP32-231733?style=flat-square&logo=espressif&logoColor=FF7777)
+![STM32](https://img.shields.io/badge/STM32-231733?style=flat-square&logo=stmicroelectronics&logoColor=A6C7FF)
+![Arduino](https://img.shields.io/badge/Arduino-231733?style=flat-square&logo=arduino&logoColor=6EDBDB)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-231733?style=flat-square)
+![MQTT](https://img.shields.io/badge/MQTT-231733?style=flat-square&logo=mqtt&logoColor=C6A6FF)
+![Wokwi](https://img.shields.io/badge/Wokwi-231733?style=flat-square)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-231733?style=flat-square)
+
+**Development and deployment**
+
+![Git](https://img.shields.io/badge/Git-231733?style=flat-square&logo=git&logoColor=FF886F)
+![GitHub](https://img.shields.io/badge/GitHub-231733?style=flat-square&logo=github&logoColor=FFFFFF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-231733?style=flat-square&logo=githubactions&logoColor=85BFFF)
+![Vitest](https://img.shields.io/badge/Vitest-231733?style=flat-square&logo=vitest&logoColor=B8E27A)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-231733?style=flat-square&logo=cloudflareworkers&logoColor=FFAA67)
+![Netlify](https://img.shields.io/badge/Netlify-231733?style=flat-square&logo=netlify&logoColor=5BE0DF)
+![Vercel](https://img.shields.io/badge/Vercel-231733?style=flat-square&logo=vercel&logoColor=FFFFFF)
+
+**Systems coursework**
+
+![UPPAAL](https://img.shields.io/badge/UPPAAL-231733?style=flat-square)
+![Hadoop MapReduce](https://img.shields.io/badge/Hadoop_MapReduce-231733?style=flat-square&logo=apachehadoop&logoColor=FFE79B)
+![HDFS](https://img.shields.io/badge/HDFS-231733?style=flat-square&logo=apachehadoop&logoColor=FFE79B)
+![Maven](https://img.shields.io/badge/Maven-231733?style=flat-square&logo=apachemaven&logoColor=FF9D91)
+![Docker](https://img.shields.io/badge/Docker-231733?style=flat-square&logo=docker&logoColor=81C9FF)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-231733?style=flat-square&logo=ubuntu&logoColor=FF8E69)
 
 ## GitHub activity
 
