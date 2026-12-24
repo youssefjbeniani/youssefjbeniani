@@ -1,0 +1,40 @@
+name: Refresh contribution snake
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/profile-snake.yml]
+  schedule:
+    - cron: '42 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate light and dark contribution animations
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#ac327f&color_dots=#eee7f4,#f2bfdf,#e38ec7,#c959a4,#953178
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#ff94d5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish the contribution animations
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
+        with:
+          target_branch: profile-activity
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
