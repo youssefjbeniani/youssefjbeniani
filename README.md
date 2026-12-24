@@ -4,7 +4,9 @@
 
 I’m pursuing a **Licence en Ingénierie des Systèmes Informatiques, parcours Internet des Objets (IoT)** at the Faculty of Sciences of Tunis (FST), with graduation expected in June 2027. I’m interested in full-stack web development, embedded systems, and applied machine learning.
 
-[Portfolio](https://youssef-jb-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/youssef-jbeniani-78298933a/) · [Email](mailto:youssefjbeniani0@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-231733?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODBFOEZGIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQiIHJ5PSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMThNNSA2aDE0TTUgMThoMTQiLz48L2c%2BPC9zdmc%2B)](https://youssef-jb-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-231733?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iIzgwQzdGRiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTkgOWg0djJjMS0yIDgtNCA4IDN2N2gtNHYtN2MwLTMtNC0zLTQgMHY3SDl6Ii8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIiLz48L2c%2BPC9zdmc%2B)](https://www.linkedin.com/in/youssef-jbeniani-78298933a/)
+[![Email](https://img.shields.io/badge/Email-231733?style=flat-square&logo=gmail&logoColor=FF94B8)](mailto:youssefjbeniani0@gmail.com)
 
 ## Selected projects
 
