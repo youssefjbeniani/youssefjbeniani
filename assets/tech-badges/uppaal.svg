@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="71" height="20" role="img" aria-label="UPPAAL">
   <title>UPPAAL</title>
-  <rect width="71" height="20" fill="#231733"/>
+  <rect width="71" height="20" rx="3" fill="#3E4861"/>
   <svg x="5" y="3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C6A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="6" r="3"/><path d="m7 16 10-8m-6 0h6v6"/></svg>
   <g transform="translate(18 0)"><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110"><text x="265" y="140" textLength="430" transform="scale(.1)">UPPAAL</text></g></g>
 </svg>
