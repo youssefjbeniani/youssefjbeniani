@@ -55,9 +55,6 @@ For this university water-monitoring project fork, I changed how the backend han
 
 ## GitHub activity
 
-<details>
-<summary>Contribution summary and animation</summary>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=youssefjbeniani&amp;theme=default" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=youssefjbeniani&amp;theme=synthwave" width="100%" alt="GitHub public activity summary for Youssef Jbeniani" />
@@ -67,5 +64,3 @@ For this university water-monitoring project fork, I changed how the backend han
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/youssefjbeniani/youssefjbeniani/profile-activity/github-snake.svg" />
   <img src="https://raw.githubusercontent.com/youssefjbeniani/youssefjbeniani/profile-activity/github-snake-dark.svg" width="100%" alt="Animated snake moving through Youssef Jbeniani's GitHub contribution grid" />
 </picture>
-
-</details>
