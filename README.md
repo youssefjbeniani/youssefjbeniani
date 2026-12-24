@@ -1,4 +1,4 @@
-![Youssef Jbeniani · Computing and IoT student in Tunisia](assets/synthwave-banner.svg)
+![Youssef Jbeniani · Computing and IoT student in Tunisia](assets/synthwave-banner-v2.svg)
 
 ## Let's connect
 
