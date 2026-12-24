@@ -50,9 +50,9 @@ For this university water-monitoring project fork, I changed how the backend han
 ![JavaScript](https://img.shields.io/badge/JavaScript-231733?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-231733?style=flat-square&logo=typescript&logoColor=72B8FF)
 ![Python](https://img.shields.io/badge/Python-231733?style=flat-square&logo=python&logoColor=77B9F0)
-![Java](https://img.shields.io/badge/Java-231733?style=flat-square)
+![Java](assets/tech-badges/java.svg)
 ![C++](https://img.shields.io/badge/C%2B%2B-231733?style=flat-square&logo=cplusplus&logoColor=8CCEFA)
-![SQL](https://img.shields.io/badge/SQL-231733?style=flat-square)
+![SQL](assets/tech-badges/sql.svg)
 
 **Frontend**
 
@@ -70,14 +70,14 @@ For this university water-monitoring project fork, I changed how the backend han
 ![Supabase](https://img.shields.io/badge/Supabase-231733?style=flat-square&logo=supabase&logoColor=63DBA4)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-231733?style=flat-square&logo=postgresql&logoColor=85BFFF)
 ![SQLite](https://img.shields.io/badge/SQLite-231733?style=flat-square&logo=sqlite&logoColor=75CBFC)
-![JDBC](https://img.shields.io/badge/JDBC-231733?style=flat-square)
+![JDBC](assets/tech-badges/jdbc.svg)
 
 **Data and machine learning**
 
 ![NumPy](https://img.shields.io/badge/NumPy-231733?style=flat-square&logo=numpy&logoColor=8DBBFF)
 ![pandas](https://img.shields.io/badge/pandas-231733?style=flat-square&logo=pandas&logoColor=C4A7FF)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-231733?style=flat-square&logo=scikitlearn&logoColor=FFAB66)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-231733?style=flat-square)
+![Matplotlib](assets/tech-badges/matplotlib.svg)
 ![Jupyter](https://img.shields.io/badge/Jupyter-231733?style=flat-square&logo=jupyter&logoColor=FF9E69)
 ![Streamlit](https://img.shields.io/badge/Streamlit-231733?style=flat-square&logo=streamlit&logoColor=FF7777)
 
@@ -86,10 +86,10 @@ For this university water-monitoring project fork, I changed how the backend han
 ![ESP32](https://img.shields.io/badge/ESP32-231733?style=flat-square&logo=espressif&logoColor=FF7777)
 ![STM32](https://img.shields.io/badge/STM32-231733?style=flat-square&logo=stmicroelectronics&logoColor=A6C7FF)
 ![Arduino](https://img.shields.io/badge/Arduino-231733?style=flat-square&logo=arduino&logoColor=6EDBDB)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-231733?style=flat-square)
+![FreeRTOS](assets/tech-badges/freertos.svg)
 ![MQTT](https://img.shields.io/badge/MQTT-231733?style=flat-square&logo=mqtt&logoColor=C6A6FF)
-![Wokwi](https://img.shields.io/badge/Wokwi-231733?style=flat-square)
-![ThingSpeak](https://img.shields.io/badge/ThingSpeak-231733?style=flat-square)
+![Wokwi](assets/tech-badges/wokwi.svg)
+![ThingSpeak](assets/tech-badges/thingspeak.svg)
 
 **Development and deployment**
 
@@ -103,7 +103,7 @@ For this university water-monitoring project fork, I changed how the backend han
 
 **Systems coursework**
 
-![UPPAAL](https://img.shields.io/badge/UPPAAL-231733?style=flat-square)
+![UPPAAL](assets/tech-badges/uppaal.svg)
 ![Hadoop MapReduce](https://img.shields.io/badge/Hadoop_MapReduce-231733?style=flat-square&logo=apachehadoop&logoColor=FFE79B)
 ![HDFS](https://img.shields.io/badge/HDFS-231733?style=flat-square&logo=apachehadoop&logoColor=FFE79B)
 ![Maven](https://img.shields.io/badge/Maven-231733?style=flat-square&logo=apachemaven&logoColor=FF9D91)
