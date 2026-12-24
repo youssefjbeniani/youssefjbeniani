@@ -8,7 +8,15 @@
 
 ## About me
 
-I’m pursuing a **Licence en Ingénierie des Systèmes Informatiques, parcours Internet des Objets (IoT)** at the Faculty of Sciences of Tunis (FST), with graduation expected in June 2027. I’m interested in full-stack web development, embedded systems, and applied machine learning.
+### Computing and IoT student
+
+I’m pursuing a **Licence en Ingénierie des Systèmes Informatiques, parcours Internet des Objets (IoT)** at the Faculty of Sciences of Tunis (FST). **Expected graduation · June 2027**
+
+**Areas of interest**
+
+![Full-stack web development](https://img.shields.io/badge/Full--stack%20web%20development-6D28D9?style=for-the-badge)
+![Embedded systems](https://img.shields.io/badge/Embedded%20systems-075985?style=for-the-badge)
+![Applied machine learning](https://img.shields.io/badge/Applied%20machine%20learning-9D174D?style=for-the-badge)
 
 ## Selected projects
 
