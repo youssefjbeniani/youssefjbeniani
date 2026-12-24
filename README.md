@@ -45,7 +45,7 @@ I compared five models for six activities from smartphone motion data, kept part
 [![Run locally](https://img.shields.io/badge/Run%20locally-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white)](https://github.com/youssefjbeniani/smartmove#try-it-locally)
 [![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/smartmove)
 
-<a href="https://github.com/youssefjbeniani/smartmove#try-it-locally"><img src="https://raw.githubusercontent.com/youssefjbeniani/smartmove/ff60bd93516f0119a39c8dd9d7379fe57cdb54bc/docs/demo.png" width="600" alt="SmartMove’s local Streamlit demo predicting walking from a UCI HAR example"></a>
+<a href="https://github.com/youssefjbeniani/smartmove#try-it-locally"><img src="assets/smartmove-mobile.jpg" width="375" alt="SmartMove’s local Streamlit demo on mobile showing the predicted walking activity (Marcher) for a UCI HAR example"></a>
 
 ### DrinkSafe
 
@@ -58,53 +58,67 @@ For this university water-monitoring project fork, I changed how the backend han
 
 ## Tech stack
 
-### Languages
+### Featured project stack
+
+**Web applications**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-542B80?style=flat&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-542B80?style=flat&logo=typescript&logoColor=72B8FF)
-![Python](https://img.shields.io/badge/Python-542B80?style=flat&logo=python&logoColor=77B9F0)
-![Java](assets/tech-badges/java.svg)
-![C++](https://img.shields.io/badge/C%2B%2B-542B80?style=flat&logo=cplusplus&logoColor=8CCEFA)
-![SQL](assets/tech-badges/sql.svg)
-
-### Frontend
-
-![HTML](https://img.shields.io/badge/HTML-164B73?style=flat&logo=html5&logoColor=FF795B)
-![CSS](https://img.shields.io/badge/CSS-164B73?style=flat&logo=css&logoColor=C6A6FF)
 ![React](https://img.shields.io/badge/React-164B73?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-164B73?style=flat&logo=nextdotjs&logoColor=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-164B73?style=flat&logo=tailwindcss&logoColor=56DFF0)
 ![Vite](https://img.shields.io/badge/Vite-164B73?style=flat&logo=vite&logoColor=B7A2FF)
-
-### Backend and databases
-
-![Node.js](https://img.shields.io/badge/Node.js-145447?style=flat&logo=nodedotjs&logoColor=8BDB88)
-![Express](https://img.shields.io/badge/Express-145447?style=flat&logo=express&logoColor=FFFFFF)
 ![Supabase](https://img.shields.io/badge/Supabase-145447?style=flat&logo=supabase&logoColor=63DBA4)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-145447?style=flat&logo=postgresql&logoColor=85BFFF)
-![SQLite](https://img.shields.io/badge/SQLite-145447?style=flat&logo=sqlite&logoColor=75CBFC)
-![JDBC](assets/tech-badges/jdbc.svg)
 
-### Data and machine learning
+**Applied machine learning**
 
+![Python](https://img.shields.io/badge/Python-542B80?style=flat&logo=python&logoColor=77B9F0)
 ![NumPy](https://img.shields.io/badge/NumPy-732456?style=flat&logo=numpy&logoColor=8DBBFF)
 ![pandas](https://img.shields.io/badge/pandas-732456?style=flat&logo=pandas&logoColor=C4A7FF)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-732456?style=flat&logo=scikitlearn&logoColor=FFAB66)
-![Matplotlib](assets/tech-badges/matplotlib.svg)
-![Jupyter](https://img.shields.io/badge/Jupyter-732456?style=flat&logo=jupyter&logoColor=FF9E69)
 ![Streamlit](https://img.shields.io/badge/Streamlit-732456?style=flat&logo=streamlit&logoColor=FF7777)
 
-### Embedded and IoT
+**IoT and APIs**
 
 ![ESP32](https://img.shields.io/badge/ESP32-623B20?style=flat&logo=espressif&logoColor=FF7777)
+![Node.js](https://img.shields.io/badge/Node.js-145447?style=flat&logo=nodedotjs&logoColor=8BDB88)
+![Express](https://img.shields.io/badge/Express-145447?style=flat&logo=express&logoColor=FFFFFF)
+![ThingSpeak](assets/tech-badges/thingspeak.svg)
+
+<details>
+<summary>More project tools and coursework</summary>
+
+**Languages**
+
+![Java](assets/tech-badges/java.svg)
+![C++](https://img.shields.io/badge/C%2B%2B-542B80?style=flat&logo=cplusplus&logoColor=8CCEFA)
+![SQL](assets/tech-badges/sql.svg)
+
+**Frontend**
+
+![HTML](https://img.shields.io/badge/HTML-164B73?style=flat&logo=html5&logoColor=FF795B)
+![CSS](https://img.shields.io/badge/CSS-164B73?style=flat&logo=css&logoColor=C6A6FF)
+
+**Backend and databases**
+
+![SQLite](https://img.shields.io/badge/SQLite-145447?style=flat&logo=sqlite&logoColor=75CBFC)
+![JDBC](assets/tech-badges/jdbc.svg)
+
+**Data and machine learning**
+
+![Matplotlib](assets/tech-badges/matplotlib.svg)
+![Jupyter](https://img.shields.io/badge/Jupyter-732456?style=flat&logo=jupyter&logoColor=FF9E69)
+
+**Embedded and IoT**
+
 ![STM32](https://img.shields.io/badge/STM32-623B20?style=flat&logo=stmicroelectronics&logoColor=A6C7FF)
 ![Arduino](https://img.shields.io/badge/Arduino-623B20?style=flat&logo=arduino&logoColor=6EDBDB)
 ![FreeRTOS](assets/tech-badges/freertos.svg)
 ![MQTT](https://img.shields.io/badge/MQTT-623B20?style=flat&logo=mqtt&logoColor=C6A6FF)
 ![Wokwi](assets/tech-badges/wokwi.svg)
-![ThingSpeak](assets/tech-badges/thingspeak.svg)
 
-### Development and deployment
+**Development and deployment**
 
 ![Git](https://img.shields.io/badge/Git-3D3A7D?style=flat&logo=git&logoColor=FF886F)
 ![GitHub](https://img.shields.io/badge/GitHub-3D3A7D?style=flat&logo=github&logoColor=FFFFFF)
@@ -114,7 +128,7 @@ For this university water-monitoring project fork, I changed how the backend han
 ![Netlify](https://img.shields.io/badge/Netlify-3D3A7D?style=flat&logo=netlify&logoColor=5BE0DF)
 ![Vercel](https://img.shields.io/badge/Vercel-3D3A7D?style=flat&logo=vercel&logoColor=FFFFFF)
 
-### Systems coursework
+**Systems coursework**
 
 ![UPPAAL](assets/tech-badges/uppaal.svg)
 ![Hadoop MapReduce](https://img.shields.io/badge/Hadoop_MapReduce-3E4861?style=flat&logo=apachehadoop&logoColor=FFE79B)
@@ -122,6 +136,8 @@ For this university water-monitoring project fork, I changed how the backend han
 ![Maven](https://img.shields.io/badge/Maven-3E4861?style=flat&logo=apachemaven&logoColor=FF9D91)
 ![Docker](https://img.shields.io/badge/Docker-3E4861?style=flat&logo=docker&logoColor=81C9FF)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-3E4861?style=flat&logo=ubuntu&logoColor=FF8E69)
+
+</details>
 
 ## GitHub activity
 
