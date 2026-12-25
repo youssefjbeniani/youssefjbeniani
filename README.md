@@ -29,10 +29,10 @@ I contributed to the storefront and staff interfaces, built product detail and g
 [![Live storefront](https://img.shields.io/badge/Live%20storefront-7C3AED?style=for-the-badge&logo=cloudflareworkers&logoColor=white)](https://chicc-storefront.chicc-tn.workers.dev/)
 [![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/chicc-commerce)
 
-<a href="https://chicc-storefront.chicc-tn.workers.dev/"><picture>
+<picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/youssefjbeniani/youssefjbeniani/a22255fae2db5797d686dea994ce49d9a4ab242e/assets/chicc-mobile.webp" />
-  <img src="https://raw.githubusercontent.com/youssefjbeniani/chicc-commerce/addaae0e401a61300b658f64aa493a0aa284cc9a/docs/storefront.webp" width="600" alt="CHICC’s live French fragrance storefront with its phone layout, catalog button and perfume bottles">
-</picture></a>
+  <img src="https://raw.githubusercontent.com/youssefjbeniani/chicc-commerce/addaae0e401a61300b658f64aa493a0aa284cc9a/docs/storefront.webp" width="600" alt="CHICC’s live French fragrance storefront">
+</picture>
 
 ### WheelsUp
 
@@ -41,10 +41,10 @@ I built a driving-school management app in French and Tunisian Arabic for schedu
 [![Read-only demo](https://img.shields.io/badge/Read--only%20demo-7C3AED?style=for-the-badge&logo=netlify&logoColor=white)](https://wheelsup-tn.netlify.app/demo/)
 [![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/WheelsUp)
 
-<a href="https://wheelsup-tn.netlify.app/demo/"><picture>
+<picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/youssefjbeniani/youssefjbeniani/a22255fae2db5797d686dea994ce49d9a4ab242e/assets/wheelsup-mobile.webp" />
   <img src="https://raw.githubusercontent.com/youssefjbeniani/WheelsUp/7bd9460d6110003468f9a03a246560af6e1793a4/docs/demo-dashboard.webp" width="600" alt="WheelsUp’s read-only dashboard with fictional lessons and driving-school metrics">
-</picture></a>
+</picture>
 
 ### SmartMove
 
