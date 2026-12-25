@@ -42,10 +42,10 @@ I built a driving-school management app in French and Tunisian Arabic for schedu
 
 I compared five models for six activities from smartphone motion data, kept participants separate during validation, and built a Streamlit app for predictions. The selected model reached **0.9500 macro F1** on the held-out UCI HAR test set. **Python · scikit-learn · Streamlit**
 
-[![Run locally](https://img.shields.io/badge/Run%20locally-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white)](https://github.com/youssefjbeniani/smartmove#try-it-locally)
+[![Live demo](https://img.shields.io/badge/Live%20demo-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white)](https://smartmove-youssefjbeniani.streamlit.app/)
 [![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/smartmove)
 
-<a href="https://github.com/youssefjbeniani/smartmove#try-it-locally"><img src="assets/smartmove-mobile.jpg" width="375" alt="SmartMove’s local Streamlit demo on mobile showing the predicted walking activity (Marcher) for a UCI HAR example"></a>
+<a href="https://smartmove-youssefjbeniani.streamlit.app/"><img src="assets/smartmove-mobile.jpg" width="375" alt="SmartMove’s Streamlit demo on mobile showing the predicted walking activity (Marcher) for a UCI HAR example"></a>
 
 ### DrinkSafe
 
