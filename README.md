@@ -6,6 +6,8 @@
 [![CONNECT ON LINKEDIN](https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI0ZGRkZGRiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTkgOWg0djJjMS0yIDgtNCA4IDN2N2gtNHYtN2MwLTMtNC0zLTQgMHY3SDl6Ii8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIiLz48L2c%2BPC9zdmc%2B)](https://www.linkedin.com/in/youssef-jbeniani-78298933a/)
 [![EMAIL ME](https://img.shields.io/badge/EMAIL%20ME-C62828?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youssefjbeniani0@gmail.com)
 
+**Explore:** [Selected projects](#selected-projects) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
+
 ## About me
 
 ### Computing and IoT student
@@ -27,7 +29,10 @@ I contributed to the storefront and staff interfaces, built product detail and g
 [![Live storefront](https://img.shields.io/badge/Live%20storefront-7C3AED?style=for-the-badge&logo=cloudflareworkers&logoColor=white)](https://chicc-storefront.chicc-tn.workers.dev/)
 [![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/chicc-commerce)
 
-<a href="https://chicc-storefront.chicc-tn.workers.dev/"><img src="https://raw.githubusercontent.com/youssefjbeniani/chicc-commerce/addaae0e401a61300b658f64aa493a0aa284cc9a/docs/storefront.webp" width="600" alt="CHICC’s live French fragrance storefront"></a>
+<a href="https://chicc-storefront.chicc-tn.workers.dev/"><picture>
+  <source media="(max-width: 600px)" srcset="assets/chicc-mobile.webp" />
+  <img src="https://raw.githubusercontent.com/youssefjbeniani/chicc-commerce/addaae0e401a61300b658f64aa493a0aa284cc9a/docs/storefront.webp" width="600" alt="CHICC’s live French fragrance storefront with its phone layout, catalog button and perfume bottles">
+</picture></a>
 
 ### WheelsUp
 
@@ -36,7 +41,10 @@ I built a driving-school management app in French and Tunisian Arabic for schedu
 [![Read-only demo](https://img.shields.io/badge/Read--only%20demo-7C3AED?style=for-the-badge&logo=netlify&logoColor=white)](https://wheelsup-tn.netlify.app/demo/)
 [![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/WheelsUp)
 
-<a href="https://wheelsup-tn.netlify.app/demo/"><img src="https://raw.githubusercontent.com/youssefjbeniani/WheelsUp/7bd9460d6110003468f9a03a246560af6e1793a4/docs/demo-dashboard.webp" width="600" alt="WheelsUp’s read-only dashboard with fictional lessons and driving-school metrics"></a>
+<a href="https://wheelsup-tn.netlify.app/demo/"><picture>
+  <source media="(max-width: 600px)" srcset="assets/wheelsup-mobile.webp" />
+  <img src="https://raw.githubusercontent.com/youssefjbeniani/WheelsUp/7bd9460d6110003468f9a03a246560af6e1793a4/docs/demo-dashboard.webp" width="600" alt="WheelsUp’s read-only dashboard with fictional lessons and driving-school metrics">
+</picture></a>
 
 ### SmartMove
 
@@ -53,6 +61,13 @@ For this university water-monitoring project fork, I changed how the backend han
 
 [![Fork repository](https://img.shields.io/badge/Fork%20repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/DrinkSafe)
 [![Upstream project](https://img.shields.io/badge/Upstream%20project-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EdemAb6/DrinkSafe)
+
+### Connected Noise Detector
+
+I built an ESP32 prototype that watches a relative sound level, lights an LED after sustained threshold crossings, and prepares MQTT readings. **The Wokwi demo uses simulated levels and a potentiometer, not real audio.** **ESP32 · MQTT · PlatformIO**
+
+[![Interactive Wokwi demo](https://img.shields.io/badge/Interactive%20Wokwi%20demo-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgNGgxNnYxNkg0ek04IDF2M204LTN2M004IDIwdjNtOC0zdjNNMSA4aDNtLTMgOGgzbTE2LThoM20tMyA4aDNtLTEzLTcgNiAzLTYgM1oiLz48L2c%2BPC9zdmc%2B&logoColor=white)](https://wokwi.com/projects/483427224655915009)
+[![Repository](https://img.shields.io/badge/Repository-39264E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefjbeniani/detecteur-bruit-iot)
 
 [Browse all repositories](https://github.com/youssefjbeniani?tab=repositories)
 
