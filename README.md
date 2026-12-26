@@ -1,7 +1,7 @@
 # Youssef Jbeniani
 **Computer Engineering Student · IoT & Embedded Systems**
 
-📍 Tunisia &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/youssef-jbeniani-78298933a/) &nbsp; · &nbsp; [GitHub ↗](https://github.com/youssefjbeniani)
+<img src="assets/contact-pin.svg" alt="" align="center"> Tunisia &nbsp; [<img src="assets/contact-linkedin.svg" alt="LinkedIn" align="center">](https://www.linkedin.com/in/youssef-jbeniani-78298933a/) [<img src="assets/contact-github.svg" alt="GitHub" align="center">](https://github.com/youssefjbeniani)
 
 I enjoy building software that connects hardware, data, and web applications. My interests include embedded development, full-stack engineering, and applied machine learning.
 
@@ -9,9 +9,9 @@ I enjoy building software that connects hardware, data, and web applications. My
 
 | Project | Description |
 |:---|:---|
-| **[SmartMove ↗](https://github.com/youssefjbeniani/smartmove)** | Human activity recognition using smartphone sensor data. |
-| **[WheelsUp ↗](https://github.com/youssefjbeniani/WheelsUp)** | Bilingual driving school management application. |
-| **[CHICC Commerce ↗](https://github.com/youssefjbeniani/chicc-commerce)** | Multilingual e-commerce platform for fragrances. |
+| **[SmartMove <img src="assets/contact-link.svg" alt="" align="center">](https://github.com/youssefjbeniani/smartmove)** | Human activity recognition using smartphone sensor data. |
+| **[WheelsUp <img src="assets/contact-link.svg" alt="" align="center">](https://github.com/youssefjbeniani/WheelsUp)** | Bilingual driving school management application. |
+| **[CHICC Commerce <img src="assets/contact-link.svg" alt="" align="center">](https://github.com/youssefjbeniani/chicc-commerce)** | Multilingual e-commerce platform for fragrances. |
 
 ## Tech stack
 
@@ -26,4 +26,4 @@ I enjoy building software that connects hardware, data, and web applications. My
 
 ---
 
-[View all repositories →](https://github.com/youssefjbeniani?tab=repositories)
+[View all repositories <img src="assets/contact-link.svg" alt="" align="center">](https://github.com/youssefjbeniani?tab=repositories)
